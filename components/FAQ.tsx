@@ -56,18 +56,18 @@ export default function FAQ() {
   return (
     <section ref={sectionRef} className="py-20 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/20 to-transparent" />
-      
+
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Frequently Asked 
+            Frequently Asked
             <span className="bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent"> Questions</span>
           </h2>
           <p className="text-xl text-gray-300">
             Get answers to the most common questions about Workday Energy Hacks
           </p>
         </div>
-        
+
         <div className="space-y-4">
           {faqs.map((faq, index) => (
             <div
@@ -85,16 +85,16 @@ export default function FAQ() {
                 <h3 className="text-lg font-semibold text-white pr-4">
                   {faq.question}
                 </h3>
-                <ChevronDown 
+                <ChevronDown
                   className={`w-6 h-6 text-purple-400 transition-transform duration-300 flex-shrink-0 ${
                     openIndex === index ? 'rotate-180' : ''
                   }`}
                 />
               </button>
-              
+
               <div className={`transition-all duration-300 ${
-                openIndex === index 
-                  ? 'max-h-96 opacity-100' 
+                openIndex === index
+                  ? 'max-h-96 opacity-100'
                   : 'max-h-0 opacity-0'
               } overflow-hidden`}>
                 <div className="px-8 pb-6">
@@ -106,7 +106,7 @@ export default function FAQ() {
             </div>
           ))}
         </div>
-        
+
         <div className={`text-center mt-12 transition-all duration-1000 delay-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <CTAButton
             href="https://pay.hotmart.com/J101347062P?bid=1755185266193"

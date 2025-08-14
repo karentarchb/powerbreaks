@@ -15,7 +15,7 @@ export default function Footer() {
               Empowering professionals worldwide with evidence-based strategies for sustained energy and peak performance.
             </p>
           </div>
-          
+
           <div className="border-t border-gray-700/50 pt-8">
             <CTAButton
               href="https://pay.hotmart.com/J101347062P?bid=1755185266193"
@@ -23,14 +23,14 @@ export default function Footer() {
               dataCta="footer"
               className="px-10 py-4 rounded-lg text-lg mb-6"
             />
-            
+
             <div className="text-gray-500 text-sm space-y-2">
               <p>✓ Instant digital download</p>
               <p>✓ 30-day money-back guarantee</p>
               <p>✓ Compatible with all devices</p>
             </div>
           </div>
-          
+
           <div className="mt-8 pt-8 border-t border-gray-700/50 text-gray-500 text-sm">
             <p>&copy; 2024 PowerBreaks. All rights reserved.</p>
             <p className="mt-2">Transform your workday energy with proven strategies.</p>

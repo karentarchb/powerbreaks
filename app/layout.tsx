@@ -5,44 +5,53 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://powerbreaks.com'),
-  title: 'Workday Energy Hacks - PowerBreaks Ebook | Boost Your Daily Productivity',
-  description: 'Discover proven strategies to maintain high energy levels throughout your workday. Download our comprehensive ebook with actionable energy hacks for just $19.',
-  keywords: 'productivity, energy hacks, workday tips, workplace wellness, productivity ebook, energy management',
-  authors: [{ name: 'PowerBreaks' }],
-  creator: 'PowerBreaks',
-  publisher: 'PowerBreaks',
-  robots: 'index, follow',
+  metadataBase: new URL('https://www.powerbreaks.site'),
+  title: 'PowerBreaks — Workday Energy Hacks: Reduce Stress & Boost Focus in Minutes',
+  description:
+    'Beat work stress and regain focus with short, science-backed PowerBreaks. Get the “Workday Energy Hacks” ebook + printable “My Planner” for $19.',
+  keywords: [
+    'work stress','burnout prevention','workplace wellness','productivity','focus',
+    'breathing exercises','desk stretches','digital detox','energy management',
+    'mindfulness at work','office ergonomics','posture reset','micro breaks','workday energy'
+  ],
+  alternates: { canonical: 'https://www.powerbreaks.site/' },
+  icons: {
+    icon: [{ url: '/assets/powerbreaks-logo.svg', type: 'image/svg+xml' }],
+    shortcut: '/assets/powerbreaks-logo.svg',
+    apple: '/assets/powerbreaks-logo.svg',
+  },
   openGraph: {
-    title: 'Workday Energy Hacks - PowerBreaks Ebook',
-    description: 'Discover proven strategies to maintain high energy levels throughout your workday. Download our comprehensive ebook with actionable energy hacks for just $19.',
     type: 'website',
-    url: 'https://powerbreaks.com/workday-energy-hacks',
+    url: 'https://www.powerbreaks.site/',
     siteName: 'PowerBreaks',
+    title: 'PowerBreaks — Workday Energy Hacks',
+    description:
+      'Short, science-backed PowerBreaks to reduce stress and boost focus. Includes printable “My Planner”.',
     images: [
       {
-        url: 'https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+        url: 'https://www.powerbreaks.site/og/cover.jpg',
         width: 1200,
         height: 630,
-        alt: 'Workday Energy Hacks Ebook Cover',
+        alt: 'PowerBreaks: Workday Energy Hacks',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Workday Energy Hacks - PowerBreaks Ebook',
-    description: 'Discover proven strategies to maintain high energy levels throughout your workday. Download our comprehensive ebook with actionable energy hacks for just $19.',
-    images: ['https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop'],
+    title: 'PowerBreaks — Workday Energy Hacks',
+    description: 'Reduce work stress and boost focus in minutes with science-backed PowerBreaks.',
+    images: ['https://www.powerbreaks.site/og/cover.jpg'],
+    creator: '@powerbreaks',
   },
-  alternates: {
-    canonical: 'https://powerbreaks.com/workday-energy-hacks',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
   },
-  other: {
-    'og:type': 'product',
-    'product:price:amount': '19.00',
-    'product:price:currency': 'USD',
-  },
-};
+  applicationName: 'PowerBreaks',
+  themeColor: '#5B6CFF',
+  category: 'Health & Wellness',
+}
 
 export default function RootLayout({
   children,
