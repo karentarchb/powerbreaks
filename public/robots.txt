@@ -1,4 +1,9 @@
+# *
 User-agent: *
 Allow: /
 
-Sitemap: https://www.powerbreaks.site/sitemap.xml
+# Host
+Host: https://powerbreaks.site
+
+# Sitemaps
+Sitemap: https://powerbreaks.site/sitemap.xml

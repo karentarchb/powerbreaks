@@ -1,4 +1,8 @@
+/** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://www.powerbreaks.site',
+  siteUrl: 'https://powerbreaks.site',
   generateRobotsTxt: true,
-}
+  sitemapSize: 7000,
+  changefreq: 'daily',
+  priority: 0.7,
+};
